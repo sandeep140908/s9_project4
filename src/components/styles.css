@@ -1,0 +1,71 @@
+/* PAGE BACKGROUND */
+body {
+  background: url("../assets/backgroundimage2.jpg") no-repeat center center fixed;
+  background-size: cover;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.head {
+  width: 100%;
+  padding: 15px 40px;
+  background: rgba(194, 129, 51, 0.6);
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  gap: 30px;
+  z-index: 1000;
+}
+
+.head a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.head a:hover {
+  color: #ffd700;
+}
+
+/* CONTACT PAGE */
+.contact-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 90px;
+}
+
+.contact-card {
+  background: rgb(203, 150, 199);
+  padding: 30px 40px;
+  border-radius: 15px;
+  width: 350px;
+  text-align: center;
+  box-shadow: 0 0 20px #000000;
+
+}
+
+.profile-pic {
+  width: 145px;
+  height: 145px;
+  
+  border-radius: 2px;
+  border: 4px solid #000000;
+  margin-bottom: 15px;
+}
+
+.student-id {
+  color: #0f0d0d;
+  margin-bottom: 15px;
+}
+
+.info p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #000000;
+  text-align: left;
+}
